@@ -13,8 +13,6 @@ static int testsFailed = 0;
 
 void test_price(const std::string &name, float actual, float expected)
 {
-    std::cout << "[";
-
     if (std::fabs(actual - expected) < 0.001f)
     {
         std::cout << PASS;
@@ -26,7 +24,7 @@ void test_price(const std::string &name, float actual, float expected)
         testsFailed++;
     }
 
-    std::cout << "] " << name
+    std::cout << " " << name
               << " | Expected: " << expected
               << " | Got: " << actual << std::endl;
 }
