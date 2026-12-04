@@ -10,7 +10,7 @@ SRCS =	main.cpp \
 OBJS = $(SRCS:.cpp=.o)
 
 CC = c++
-FLAGS = -Wall -Wextra -Werror -Wno-unknown-pragmas -std=c++98 -g
+FLAGS = -Wall -Wextra -Werror -Wno-unknown-pragmas -g
 ##------------------------------------##
 
 all: $(NAME)

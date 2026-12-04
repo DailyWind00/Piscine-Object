@@ -30,6 +30,7 @@
 *.exe
 *.out
 *.app
+
 bank
 graph
 relationship
@@ -38,5 +39,6 @@ ocp
 lsp
 isp
 dip
+*.log
 
 .vscode/
